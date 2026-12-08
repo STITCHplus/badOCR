@@ -2,7 +2,7 @@
 
 This repository has moved to Codeberg
 
-<https://codeberg.org/KBNLresearch/badOCR>
+<https://codeberg.org/KBNLresearch/STITCHplus/src/branch/main/badOCR>
 
 ==
 Simple OAI harvester, which introduces spelling errors into the labels, and index them with SOLR.
